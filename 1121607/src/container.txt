@@ -1,0 +1,15 @@
+  <Style> 
+	.container{border:0px solid;background-color:#dbdbdb}
+  </style>
+ 
+
+    <div class="container">
+	  <h1>鹿柴 唐·王維</h1>
+	  <p>空山不見人，但聞人語響。<br>
+	  返景入深林，復照青苔上。</p>
+	</div>
+
+	<script>	 
+	 let box = document.querySelector('.container');
+	 box.insertAdjacentHTML("afterend", "<div style='text-align:center'>container寬度："+box.clientWidth+"px</div>");
+	</script>
